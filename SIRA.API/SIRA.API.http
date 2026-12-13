@@ -1,0 +1,11 @@
+@SIRA.API_HostAddress = http://localhost:5022
+
+GET {{SIRA.API_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{SIRA.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
