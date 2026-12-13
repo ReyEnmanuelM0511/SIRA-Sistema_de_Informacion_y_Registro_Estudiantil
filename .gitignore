@@ -1,0 +1,10 @@
+﻿################################################################################
+# Este archivo .gitignore ha sido creado automáticamente por Microsoft(R) Visual Studio.
+################################################################################
+
+/SIRA.API/obj
+/SIRA.Client/.vs/SIRA.Client.slnx
+/SIRA.Client/bin/Debug/net11.0
+/SIRA.Client/obj
+/SIRA.Data/obj
+/SIRA.Services/obj
