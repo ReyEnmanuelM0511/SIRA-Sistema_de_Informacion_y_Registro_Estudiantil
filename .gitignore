@@ -9,3 +9,8 @@
 /SIRA.Data/obj
 /SIRA.Services/obj
 /.vs/SIRA.Client.slnx
+/SIRA.Client/.vs/ProjectEvaluation
+/SIRA.Data/bin/Debug/net11.0
+/SIRA.API/bin/Debug/net11.0
+/SIRA.Services/bin/Debug/net11.0
+/.vs
